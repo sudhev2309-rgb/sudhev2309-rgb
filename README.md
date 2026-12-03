@@ -8,7 +8,7 @@ ESP32 | Arduino | STM32 | Raspberry Pi | Firebase | MQTT | Embedded C/C++ | 3D D
 ## Featured projects
 - [Accident Detection System](https://github.com/sudhev2309-rgb/accident-detection-telegram) - ESP32 system that detects impacts and alerts contacts by SMS, Telegram, GPS and phone call
 - [Pum Music Box](https://github.com/sudhev2309-rgb/pum-music-box)-RFID- secured music box with SD card playback, Bluetooth, web control, built-in speaker and charging port
-- [Football Robot](https://github.com/sudhev2309-rgb/football-robot)-Two-robot football game built on ESP32 with N20 gear motors, controlled from a phone web page over Wi-Fi or manually with a joystick
+- [Football Robot](https://github.com/sudhev2309-rgb/football-robot)-Two-robot football game built on ESP32 with N20 gear motors, controlled from Wi-Fi or manually with a joystick
 - [Helmet Sanitary System](https://github.com/sudhev2309-rgb/helmat-sanitory-system)-ESP32-based industrial helmet sanitization system with relay-controlled UV, water pump, sanitizer and dry fan stages, TFT display, RTC and RGB status indicators
 
 ## Contact
