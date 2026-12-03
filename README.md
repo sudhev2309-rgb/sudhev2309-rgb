@@ -1,4 +1,4 @@
-# Hi, I'm Sudhev 
+# Hi, I'm Sudhev 👋🏻 
 
 Electronics Engineer building ESP32, Arduino and IoT projects with custom 3D printed parts.
 
